@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  padding: 0;;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.box-container {
+  display: flex;
+  gap: 12px;
+  padding: 20px;
+}
+
+.box {
+  border: 2px solid black;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* PSEUDO-CLASS */
+.box:hover {
+  box-shadow: 0 12px 24px rgba(235, 13, 13, 0.3);
+}
+
+.box:nth-child(2) {
+  background-color: red;
+}
+
+/* PSEUDO-ELEMENT */
+.box::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 5px;
+  background: blue;
+}
+
+.box img {
+  border-radius: 50%;
+}
+
+.btn {
+  padding: 20px;
+  margin: 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #4ece09;
+}
